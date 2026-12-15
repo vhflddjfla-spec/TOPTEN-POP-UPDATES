@@ -1,8 +1,8 @@
 {
   "product": "TOPTEN POP Automation",
-  "version": "5.1.18",
-  "folder_name": "TOPTEN_POP_V5.1.18",
-  "download_url": "https://raw.githubusercontent.com/vhflddjfla-spec/TOPTEN-POP-UPDATES/refs/heads/main/TOPTEN_POP_V5_1_18_UPDATE.zip",
-  "sha256": "cdce1abeba16a6f76e1f738be4ce2f19e8ff6e09b967639ca983f186c16a9e66",
-  "message": "V5.1.18 - 기간한정 2장 본사 하단바/행사기간 표시, 기존 정책 및 매장 데이터 보존"
+  "version": "5.1.19",
+  "folder_name": "TOPTEN_POP_V5.1.19",
+  "download_url": "https://raw.githubusercontent.com/vhflddjfla-spec/TOPTEN-POP-UPDATES/refs/heads/main/TOPTEN_POP_V5_1_19_UPDATE.zip",
+  "sha256": "9bdc67ba7a0b8e2f0d535541535b3be4e560345be8e0b07265e208a9ee2fea38",
+  "message": "V5.1.19 (R10) - AI 준비 단계 최적화, 본사 이미지 우선 매칭, 영구 캐시, 중복 제거·오류 복구, 기존 매장 데이터 보존"
 }
