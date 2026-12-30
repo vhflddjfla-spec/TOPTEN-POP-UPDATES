@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "master_version": "pm-05a4d3a651a447d4",
+  "master_version": "pm-65d046cbf15d7f70",
   "file_name": "TOPTEN_PRICE_POLICY_MASTER.xlsx",
   "download_url": "https://raw.githubusercontent.com/vhflddjfla-spec/TOPTEN-POP-UPDATES/refs/heads/main/TOPTEN_PRICE_POLICY_MASTER.xlsx",
-  "sha256": "05a4d3a651a447d4fc320eb5f1c528648a4018f741c1ab27522f729f42c8cd4c",
+  "sha256": "65d046cbf15d7f7003f59d3720fee76651af50c79dd65bf0bcc16e94988a7df7",
   "minimum_app_version": "5.1.18",
-  "published_at": "2026-12-28T14:37:12",
-  "message": "TOPTEN V5.1.18 가격정책·신상등록·입력정리 pm-05a4d3a651a447d4"
+  "published_at": "2026-12-30T15:06:17",
+  "message": "TOPTEN V5.1.18 가격정책·신상등록·입력정리 pm-65d046cbf15d7f70"
 }
