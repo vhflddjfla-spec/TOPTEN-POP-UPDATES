@@ -1,8 +1,8 @@
 {
   "product": "TOPTEN POP Automation",
-  "version": "5.2.0",
-  "folder_name": "TOPTEN_POP_V5.2.0",
-  "download_url": "https://raw.githubusercontent.com/vhflddjfla-spec/TOPTEN-POP-UPDATES/refs/heads/main/TOPTEN_POP_V5_2_0_UPDATE.zip",
-  "sha256": "6974b9a812ca5303ffe2b8e38eb7923cce88c9106d1b5b29f21cbe03ad0084f8",
-  "message": "V5.2.0 (R6) - 바코드 연속 스캔·가격정책 비교·POP 출력대기·변경 검증·본사 이미지 외부 품번 표시·AI 데이터 보호"
+  "version": "5.2.1",
+  "folder_name": "TOPTEN_POP_V5.2.1",
+  "download_url": "https://raw.githubusercontent.com/vhflddjfla-spec/TOPTEN-POP-UPDATES/refs/heads/main/TOPTEN_POP_V5_2_1_UPDATE.zip",
+  "sha256": "623fd44253e96352f1507ac549275f1cac51f6d283017f734ffa4b2a38d16deb",
+  "message": "V5.2.1 (R19) - 라인업 품번별 검증, 한영 상품명/성별 경량 매칭, VL 독립 엔진, 기존 정책 및 POP 유지"
 }
