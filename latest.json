@@ -1,8 +1,8 @@
 {
   "product": "TOPTEN POP Automation",
-  "version": "5.1.19",
-  "folder_name": "TOPTEN_POP_V5.1.19",
-  "download_url": "https://raw.githubusercontent.com/vhflddjfla-spec/TOPTEN-POP-UPDATES/refs/heads/main/TOPTEN_POP_V5_1_19_UPDATE.zip",
-  "sha256": "9bdc67ba7a0b8e2f0d535541535b3be4e560345be8e0b07265e208a9ee2fea38",
-  "message": "V5.1.19 (R10) - AI 준비 단계 최적화, 본사 이미지 우선 매칭, 영구 캐시, 중복 제거·오류 복구, 기존 매장 데이터 보존"
+  "version": "5.2.0",
+  "folder_name": "TOPTEN_POP_V5.2.0",
+  "download_url": "https://raw.githubusercontent.com/vhflddjfla-spec/TOPTEN-POP-UPDATES/refs/heads/main/TOPTEN_POP_V5_2_0_UPDATE.zip",
+  "sha256": "6974b9a812ca5303ffe2b8e38eb7923cce88c9106d1b5b29f21cbe03ad0084f8",
+  "message": "V5.2.0 (R6) - 바코드 연속 스캔·가격정책 비교·POP 출력대기·변경 검증·본사 이미지 외부 품번 표시·AI 데이터 보호"
 }
